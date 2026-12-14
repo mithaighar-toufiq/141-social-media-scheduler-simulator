@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#141 Social Media Scheduler Simulator — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><svg width="48" height="48" viewBox="0 0 48 48" aria-label="logo"><rect x="6" y="9" width="36" height="33" rx="5" fill="#f6f3ec"/><rect x="6" y="9" width="36" height="9" rx="5" fill="#f2b705"/><circle cx="15" cy="29" r="3.4" fill="#26221c"/><circle cx="24" cy="29" r="3.4" fill="#f2b705"/><circle cx="33" cy="29" r="3.4" fill="#26221c"/><circle cx="15" cy="37" r="3.4" fill="#f2b705"/><circle cx="24" cy="37" r="3.4" fill="#26221c"/></svg>
+<div><h1><span>#141</span> PostPlanner Simulator</h1><div class="sub">Intermediate &middot; Social Media Scheduler Simulator</div></div>
+<span class="badge">SIMULATOR — NEVER POSTS FOR REAL</span></header>
+<main>
+<div><section class="card"><h2>Compose post</h2>
+<label>Platforms (simulated)</label><div class="plats" id="plats"></div>
+<label>Post text</label><textarea id="text" placeholder="Write your post... #hashtags welcome"></textarea>
+<div class="count" id="count">0 characters</div>
+<label>Schedule for</label><input type="datetime-local" id="when">
+<div class="msg" id="msg"></div>
+<button id="scheduleBtn">Schedule post</button><button class="ghost" id="nowBtn">Publish now (simulated)</button>
+<p class="when" style="line-height:1.6">Nothing here connects to any social account. "Publishing" only writes a line in the simulated log below.</p>
+</section>
+<section class="card"><h2>Simulated publish log</h2><div id="log"></div></section></div>
+<div><section class="card"><div class="calNav"><button class="ghost small" id="prevM" aria-label="Previous month"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-1px" ><path d="M15 4l-8 8 8 8 2.5-2.5L12 12l5.5-5.5z"/></svg></button><b id="calTitle"></b><button class="ghost small" id="nextM" aria-label="Next month"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-1px" ><path d="M9 4l8 8-8 8-2.5-2.5L12 12 6.5 6.5z"/></svg></button>
+<span class="when" id="stats"></span></div><div class="cal" id="cal"></div></section>
+<section class="card"><h2>Queue</h2><div id="queue"></div></section></div>
+</main><footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>
